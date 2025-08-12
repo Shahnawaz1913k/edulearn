@@ -1,4 +1,4 @@
-import 'zone.js'; // ✅ Must be first
+import 'zone.js'; 
 
 import { bootstrapApplication } from '@angular/platform-browser';
 import { importProvidersFrom } from '@angular/core';

@@ -28,7 +28,7 @@ export class AppComponent {
   selectedCourse: any = null;
 
   onCourseSelected(course: any) {
-    // shallow copy to avoid accidental two-way edits from the list
+    
     this.selectedCourse = course;
   }
 }
